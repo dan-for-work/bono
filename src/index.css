@@ -1,0 +1,19 @@
+@import "./styles/typography.css";
+@import "./styles/buttons.css";
+@import "@fontsource-variable/inter";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-feature-settings: 'liga' 1, 'calt' 1; /* fix for Chrome */
+  font-display: 'swap';
+}
+@supports (font-variation-settings: normal) {
+  :root { font-family: InterVariable, sans-serif; }
+}
+
+html {
+  scroll-behavior: smooth;
+}

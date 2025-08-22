@@ -1,0 +1,46 @@
+/* стили кнопок, применяются по классам, размеры кнопок применяются автоматически по брейкпоинтам */
+@layer components {
+  /* Основная кнопка */
+  .btn-primary {
+    @apply rounded-[80px] gap-[10px] tracking-[0.08em] text-center p-[13px_24px_14px_24px] xl:p-[17px_28px_18px_28px];
+  }
+  /* Белая */
+  .btn-primary-white {
+    @apply bg-white text-black transition-colors duration-100;
+  }
+  /* Черная */
+  .btn-primary-black {
+    @apply bg-black hover:bg-[#303236] transition-colors duration-100;
+  }
+
+  /* Вторичная кнопка */
+  .btn-secondary {
+    @apply bg-[#EDF5FF1A] blur-[20%] rounded-[80px] hover:bg-[#EDF5FF33] text-center transition-colors duration-100 p-[13px_24px_14px_24px] xl:p-[17px_28px_18px_28px] tracking-[0.08em];
+  }
+  /* Третичная кнопка */
+  .btn-tertiary {
+    @apply bg-[#EDF5FF1A] rounded-[64px] hover:bg-[#EDF5FF33] text-center transition-colors duration-100 p-[6px_12px] xl:p-[6px_14px];
+  }
+
+  .social {
+    @apply h-[51px] w-[51px] xl:h-[59px] xl:w-[59px] bg-[#EDF5FF1A] p-4 rounded-full items-center justify-center flex;
+  }
+
+  .icon {
+    @apply fill-white h-[18px] w-[18px] xl:h-5 xl:w-5
+  }
+
+  /* .btn-s {
+    @apply p-[13px_24px_14px_24px];
+  }
+  .btn-m {
+    @apply p-[17px_28px_18px_28px];
+  }
+  .btn-xs {
+    @apply p-[6px_14px];
+  }
+
+  .btn-xxs {
+    @apply p-[6px_12px];
+  } */
+}

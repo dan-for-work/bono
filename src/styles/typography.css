@@ -1,0 +1,51 @@
+/* стили текстов применяются автоматически по тегам html, кроме случаев body, link и тд */
+@layer base {
+  /* везде стоит tracking для pixel perfect */
+  body {
+    @apply text-white font-medium h-fit;
+  }
+  /* Заголовки */
+  h1 {
+    @apply text-h1 xl:text-h1-xl tracking-[-0.015em] xl:tracking-[-0.01em];
+  }
+  h2 {
+    @apply text-h2 xl:text-h2-xl tracking-[-0.02em] xl:tracking-[-0.01em];
+  }
+  h3 {
+    @apply text-h3 xl:text-h3-xl;
+  }
+
+  /* Абзацы и body */
+  p {
+    @apply text-p xl:text-p-xl tracking-[-0.02em] xl:tracking-[0.04em];
+  }
+  .body-m {
+    @apply text-p xl:text-p-xl font-normal;
+  }
+  small,
+  .body-s {
+    @apply text-body-s xl:text-body-s-xl font-normal;
+  }
+
+  /* Ссылки */
+  a,
+  .link-m {
+    @apply text-link-m xl:text-link-m-xl xl:tracking-[0.04em];
+  }
+  .link-s {
+    @apply text-link-s xl:text-link-s-xl xl:tracking-[0.02em];
+  }
+
+  /* Навигация */
+  nav {
+    @apply text-nav-link xl:text-nav-link-xl tracking-[-0.02em] xl:tracking-[0.02em] hover:text-[#85888F] transition-opacity duration-100;
+  }
+
+  /* Подписи и дисклеймер */
+  .caption {
+    @apply text-caption xl:text-caption-xl;
+  }
+  .disclaimer {
+    @apply text-disclaimer xl:text-disclaimer-xl font-normal;
+  }
+}
