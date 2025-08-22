@@ -28,7 +28,7 @@
 
 Бонус - метрики Lighthouse
 
-![Метрики](/assets/metrics.png)
+![Метрики](/assets/metrics.jpg)
 
 ``components``
 
