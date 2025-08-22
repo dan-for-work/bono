@@ -12,13 +12,13 @@ function CardsSection() {
         className="text-center xl:mt-[240px] mb-8 xl:mb-12 z-10 max-w-[710px] hidden xl:block"
         id="custom-card-title"
       >
-        Get noticed with a custom card to fit your style
+        Get noticed with a custom card to <span className="text-text">fit your style</span>
       </h1>
       <h2
         className="text-center mt-[120px] mx-4 mb-8 z-10 block xl:hidden w-[335px]"
         id="custom-card-title-mobile"
       >
-        Get noticed with a custom card to fit your style
+        Get noticed with a custom card to <span className="text-text">fit your style</span>
       </h2>
       <p
         className="body-m text-center text-text mx-4 mb-16 z-10 max-w-[626px] tracking-wide"

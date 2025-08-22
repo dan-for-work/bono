@@ -2,7 +2,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import ResponsiveImage from "../components/ResponsiveImage";
 import { useRef } from "react";
-import { useGsapTextPop } from "../components/animations/useGsapTextPop";
+import { useGsapTextPop } from "../animations/useGsapTextPop";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -26,7 +26,7 @@ function AppSection() {
             className="text-left xl:max-w-[530px]"
             id="spending-at-fingertips-title"
           >
-            Spending insights at your fingertips
+            Spending insights <span className="text-text">at your fingertips</span>
           </h2>
           <p
             className="body-m text-text xl:max-w-[510px] xl:tracking-[0.03em] tracking-wide"

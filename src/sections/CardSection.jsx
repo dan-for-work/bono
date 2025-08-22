@@ -1,6 +1,6 @@
 import { useRef } from "react";
 import ResponsiveImage from "../components/ResponsiveImage";
-import { useGsapHandAppear } from "../components/animations/useGsapHandAppear";
+import { useGsapHandAppear } from "../animations/useGsapHandAppear";
 
 function CardSection() {
   const handRef = useRef();
@@ -17,7 +17,7 @@ function CardSection() {
           className="text-center xl:text-left max-w-[540px]"
           id="physical-debit-card-title"
         >
-          Spend anywhere with a physical debit card
+          Spend anywhere with a <span className="text-text">physical debit card</span>
         </h2>
         <p
           className="body-m xl:text-left text-text px-4 xl:w-[510px] w-[343px] xl:px-0 max-w-[510px] text-center"
