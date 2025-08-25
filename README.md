@@ -52,6 +52,12 @@ Gsap анимации, вынесенные в отдельные хуки, чт
 
 Каждая картинка импортируется в 8 вариациях - **пк/мобильная** x **x1/x2** x **avif/png**. Все автоматически подтягивается через компонент [ResponsiveImage.jsx](src/components/ResponsiveImage.jsx) (в папке обязательно должны быть **все** 8 вариантов), также картинки разбиты по папкам соответственно их расположению по секциям: [glass-promo](public/images/main/glass) или [phone-screen](public/images/app/phone)
 
+## 📺 Шейдер
+
+В футере есть шейдер React Three Fiber, он виден только при ширине 1440+, описание работы в папке[LensEffect](src/components/LensEffect)
+
+![Демонстрация шейдера](/assets/shader.mp4)
+
 ## 📲 Деплой
 
 [Netlify](https://glistening-axolotl-a17219.netlify.app/)
