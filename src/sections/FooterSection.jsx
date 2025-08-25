@@ -6,6 +6,7 @@ import LinkedInIcon from "../components/Icons/LinkedInIcon";
 import TelegramIcon from "../components/Icons/TelegramIcon";
 import WivoLogo from "../components/Icons/WivoLogo";
 import XIcon from "../components/Icons/XIcon";
+import LensEffect from "../components/LensEffect/LensEffect";
 import NavLinks from "../components/NavLinks";
 import Social from "../components/Social";
 
@@ -18,7 +19,7 @@ function FooterSection() {
 
   return (
     <footer className="bg-text flex flex-col items-start p-4 xl:p-10 xl:h-screen">
-      <div className="flex flex-col xl:flex-row gap-6 mb-14 xl:mb-0 justify-between items-start xl:items-center w-full">
+      <div className="flex flex-col xl:flex-row gap-6 mb-14 xl:mb-0 justify-between z-10 items-start xl:items-center w-full">
         <NavLinks small />
         <WivoLogo className="fill-white block xl:hidden" />
         <a
@@ -33,11 +34,15 @@ function FooterSection() {
         </a>
       </div>
 
-      <div className="xl:flex hidden flex-1 items-center justify-center w-full">
+      {/* <div className="xl:flex hidden flex-1 items-center justify-center w-full">
         <WivoLogo className="fill-white h-[45%] w-auto" />
-      </div>
+      </div> */}
 
-      <div className="flex xl:flex-row-reverse flex-col xl:justify-between items-start w-full gap-[52px]">
+      <div className="relative hidden xl:flex flex-1 w-full">
+                <LensEffect className="h-full w-full absolute z-0"/>
+            </div>
+
+      <div className="flex xl:flex-row-reverse flex-col xl:justify-between z-10 items-start w-full gap-[52px]">
         <div className="flex flex-col items-start gap-6 xl:gap-4">
           <p className="link-m">Follow us</p>
           <div className="flex flex-row items-center gap-[14px] xl:gap-4">
